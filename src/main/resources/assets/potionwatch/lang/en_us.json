@@ -1,0 +1,13 @@
+{
+  "itemGroup.potionwatch": "Example Mod Tab",
+  "block.potionwatch.example_block": "Example Block",
+  "item.potionwatch.example_item": "Example Item",
+
+  "potionwatch.configuration.title": "Potion Watch Configs",
+  "potionwatch.configuration.section.potionwatch.common.toml": "Potion Watch Configs",
+  "potionwatch.configuration.section.potionwatch.common.toml.title": "Potion Watch Configs",
+  "potionwatch.configuration.items": "Item List",
+  "potionwatch.configuration.logDirtBlock": "Log Dirt Block",
+  "potionwatch.configuration.magicNumberIntroduction": "Magic Number Text",
+  "potionwatch.configuration.magicNumber": "Magic Number"
+}
