@@ -1,4 +1,4 @@
-package com.bearster.potionwatch;
+package net.bearster.potionwatch;
 
 import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;
@@ -11,9 +11,9 @@ import net.neoforged.neoforge.client.gui.ConfigurationScreen;
 import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 
 // This class will not load on dedicated servers. Accessing client side code from here is safe.
-@Mod(value = PotionWatch.MODID, dist = Dist.CLIENT)
+@Mod(value = PotionWatch.MOD_ID, dist = Dist.CLIENT)
 // You can use EventBusSubscriber to automatically register all static methods in the class annotated with @SubscribeEvent
-@EventBusSubscriber(modid = PotionWatch.MODID, value = Dist.CLIENT)
+@EventBusSubscriber(modid = PotionWatch.MOD_ID, value = Dist.CLIENT)
 public class PotionWatchClient {
     public PotionWatchClient(ModContainer container) {
         // Allows NeoForge to create a config screen for this mod's configs.
